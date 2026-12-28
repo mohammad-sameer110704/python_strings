@@ -12,10 +12,10 @@ def anagramStrings(s, t):
         else:
             order[t[i]]=-1
 
-        for value in order.values():
-            if value != 0:
-                return False
-        return True
+    for value in order.values():
+        if value != 0:
+            return False
+    return True
 s=str(input("Enter a string : "))
 t=str(input("Enter a string : "))
-anagramStrings(s,t)
+print(anagramStrings(s,t))
