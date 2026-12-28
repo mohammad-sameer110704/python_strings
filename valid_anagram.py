@@ -16,3 +16,5 @@ def anagramStrings(s, t):
             if value != 0:
                 return False
         return True
+s=str(input("Enter a string : "))
+t=str(input("Enter a string : "))
