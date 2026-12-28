@@ -18,3 +18,4 @@ def anagramStrings(s, t):
         return True
 s=str(input("Enter a string : "))
 t=str(input("Enter a string : "))
+anagramStrings(s,t)
