@@ -7,11 +7,10 @@ def anagramStrings(s, t):
             order[s[i]]=order[s[i]]+1
         else:
             order[s[i]]=1
-
         if t[i] in order:
             order[t[i]]=order[t[i]]-1    
         else:
-                order[t[i]]=-1
+            order[t[i]]=-1
 
         for value in order.values():
             if value != 0:
