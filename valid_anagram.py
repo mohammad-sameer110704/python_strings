@@ -1,6 +1,6 @@
 def anagramStrings(s, t):
     if len(s) != len(t):
-            return False
+        return False
         order={}
         for i in range(len(s)):
             if s[i] in order:
